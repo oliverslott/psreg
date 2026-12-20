@@ -1,5 +1,7 @@
 # PSReg v2 — Predictable-Spread Regularization
 
+**[Live Interactive PushT Video Demo](https://oliverslott.github.io/psreg/pusht_website/)** · **[Read the Paper (PDF)](https://github.com/oliverslott/psreg/blob/main/paper/main.pdf)** · **[Drop-In PyTorch Code (`psreg.py`)](https://github.com/oliverslott/psreg/blob/main/psreg.py)**
+
 > **Stop rewarding raw marginal spread (`SIGReg`, `VICReg`). Reward only *predictable spread* — how much better a world model predicts the future than guessing the average.**
 
 **`PSReg v2`** (`psreg.py`) is a standalone, zero-dependency PyTorch drop-in replacement for **SIGReg** (LeJEPA) and **VICReg** in self-supervised world models and Joint-Embedding Predictive Architectures (JEPAs). It works across **online (no-EMA)**, **trajectory/episode**, and **strict detached-EMA** training using **ONE single default configuration (`PSReg()`)** — zero per-task tuning.
@@ -68,7 +70,7 @@ From-scratch 4-stage Residual ConvNet (`84×84×3` RGB, **ZERO pretrained ImageN
 | `cheetah-run` / `clean` (Control) | `0.328` | `0.644` | **`0.740 ± 0.002`** | Beats both even with zero distractors |
 
 ### 2. 4-Regime Closed-Loop PushT Manipulation (16 Held-Out Poses × 140 Steps)
-Interactive 64-video HD local comparison site: `pusht_website/index.html`
+Interactive 64-video HD comparison site: **[Live Demo](https://oliverslott.github.io/psreg/pusht_website/)** (`pusht_website/index.html`)
 
 | Regime | `SIGReg` Peak IoU (Rot $R^2$) | `VICReg` Peak IoU (Rot $R^2$) | **`PSReg v2` Peak IoU (Rot $R^2$)** |
 |---|---:|---:|---:|
