@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psreg"
+version = "2.0.0"
+description = "PSReg v2: Predictable-Spread Regularization — Drop-in replacement for SIGReg and VICReg in self-supervised world models and JEPAs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["jepa", "world-models", "self-supervised-learning", "sigreg", "vicreg", "representation-learning", "pytorch"]
+dependencies = [
+    "torch>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+benchmarks = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "opencv-python>=4.8",
+    "torchvision>=0.16",
+    "pymunk>=6.6",
+    "dm-control>=1.0",
+    "mujoco>=3.1",
+    "huggingface-hub>=0.24",
+    "pyarrow>=15.0",
+]
+
+[tool.setuptools]
+py-modules = ["psreg"]

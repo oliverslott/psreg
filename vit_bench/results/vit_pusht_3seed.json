@@ -1,0 +1,1011 @@
+{
+  "device": "NVIDIA GeForce RTX 3080",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 1200,
+  "results": {
+    "camera_sensor_noise": {
+      "SIGReg": {
+        "runs": [
+          {
+            "agent_r2_lin": -0.091,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1216,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0689,
+            "block_rot_r2_mlp": -0.0062,
+            "reward_r2_mlp": 0.608,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.2745,
+            "static_calib_mlp": 0.2448,
+            "sensor_noise_lin": 0.0259,
+            "sensor_noise_mlp": -0.0005,
+            "roll1_r2": 0.8079,
+            "roll4_r2": 0.7019,
+            "eff_rank": 5.71,
+            "z_std": 0.9086,
+            "train_sec": 88.7,
+            "ms_per_step": 72.52,
+            "peak_vram_mb": 2897.9,
+            "enc_params_m": 10.99,
+            "final_loss": 0.9555,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": -0.0929,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1216,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0701,
+            "block_rot_r2_mlp": -0.0062,
+            "reward_r2_mlp": 0.5809,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.2896,
+            "static_calib_mlp": 0.1926,
+            "sensor_noise_lin": 0.0321,
+            "sensor_noise_mlp": 0.0094,
+            "roll1_r2": 0.786,
+            "roll4_r2": 0.6579,
+            "eff_rank": 6.71,
+            "z_std": 0.893,
+            "train_sec": 90.6,
+            "ms_per_step": 75.39,
+            "peak_vram_mb": 2986.5,
+            "enc_params_m": 10.99,
+            "final_loss": 0.7256,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": -0.091,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1216,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0778,
+            "block_rot_r2_mlp": 0.0541,
+            "reward_r2_mlp": 0.6411,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.3008,
+            "static_calib_mlp": 0.2519,
+            "sensor_noise_lin": 0.0308,
+            "sensor_noise_mlp": 0.0048,
+            "roll1_r2": 0.8216,
+            "roll4_r2": 0.7117,
+            "eff_rank": 5.79,
+            "z_std": 0.8642,
+            "train_sec": 91.7,
+            "ms_per_step": 76.36,
+            "peak_vram_mb": 2988.0,
+            "enc_params_m": 10.99,
+            "final_loss": 0.6457,
+            "nan_steps": 0
+          }
+        ],
+        "agg": {
+          "agent_r2_lin": {
+            "mean": -0.0916,
+            "std": 0.0009
+          },
+          "agent_r2_mlp": {
+            "mean": -0.091,
+            "std": 0.0
+          },
+          "block_pos_r2_lin": {
+            "mean": -0.1216,
+            "std": 0.0
+          },
+          "block_pos_r2_mlp": {
+            "mean": -0.1216,
+            "std": 0.0
+          },
+          "block_rot_r2_lin": {
+            "mean": 0.0723,
+            "std": 0.0039
+          },
+          "block_rot_r2_mlp": {
+            "mean": 0.0139,
+            "std": 0.0284
+          },
+          "reward_r2_mlp": {
+            "mean": 0.61,
+            "std": 0.0246
+          },
+          "action_r2_mlp": {
+            "mean": -0.0927,
+            "std": 0.0
+          },
+          "static_calib_lin": {
+            "mean": 0.2883,
+            "std": 0.0108
+          },
+          "static_calib_mlp": {
+            "mean": 0.2298,
+            "std": 0.0264
+          },
+          "sensor_noise_lin": {
+            "mean": 0.0296,
+            "std": 0.0027
+          },
+          "sensor_noise_mlp": {
+            "mean": 0.0046,
+            "std": 0.004
+          },
+          "roll1_r2": {
+            "mean": 0.8052,
+            "std": 0.0147
+          },
+          "roll4_r2": {
+            "mean": 0.6905,
+            "std": 0.0234
+          },
+          "eff_rank": {
+            "mean": 6.07,
+            "std": 0.4537
+          },
+          "z_std": {
+            "mean": 0.8886,
+            "std": 0.0184
+          },
+          "train_sec": {
+            "mean": 90.3333,
+            "std": 1.2392
+          },
+          "ms_per_step": {
+            "mean": 74.7567,
+            "std": 1.6304
+          },
+          "peak_vram_mb": {
+            "mean": 2957.4667,
+            "std": 42.1244
+          },
+          "enc_params_m": {
+            "mean": 10.99,
+            "std": 0.0
+          },
+          "final_loss": {
+            "mean": 0.7756,
+            "std": 0.1313
+          },
+          "nan_steps": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "VICReg": {
+        "runs": [
+          {
+            "agent_r2_lin": -0.091,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1216,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0762,
+            "block_rot_r2_mlp": 0.0274,
+            "reward_r2_mlp": 0.7573,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.422,
+            "static_calib_mlp": 0.2406,
+            "sensor_noise_lin": 0.0367,
+            "sensor_noise_mlp": 0.0241,
+            "roll1_r2": 0.9026,
+            "roll4_r2": 0.8383,
+            "eff_rank": 5.01,
+            "z_std": 0.3843,
+            "train_sec": 98.7,
+            "ms_per_step": 82.08,
+            "peak_vram_mb": 2988.0,
+            "enc_params_m": 10.99,
+            "final_loss": 0.723,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": -0.0432,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1216,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0429,
+            "block_rot_r2_mlp": -0.0262,
+            "reward_r2_mlp": 0.4582,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.3687,
+            "static_calib_mlp": 0.191,
+            "sensor_noise_lin": 0.0382,
+            "sensor_noise_mlp": 0.0349,
+            "roll1_r2": 0.7604,
+            "roll4_r2": 0.7048,
+            "eff_rank": 5.65,
+            "z_std": 0.386,
+            "train_sec": 95.8,
+            "ms_per_step": 79.66,
+            "peak_vram_mb": 2989.4,
+            "enc_params_m": 10.99,
+            "final_loss": 0.7411,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": -0.0326,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1216,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0913,
+            "block_rot_r2_mlp": -0.0062,
+            "reward_r2_mlp": 0.7797,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.4082,
+            "static_calib_mlp": 0.1781,
+            "sensor_noise_lin": 0.028,
+            "sensor_noise_mlp": -0.0004,
+            "roll1_r2": 0.9273,
+            "roll4_r2": 0.8605,
+            "eff_rank": 10.31,
+            "z_std": 0.4869,
+            "train_sec": 96.1,
+            "ms_per_step": 80.0,
+            "peak_vram_mb": 2990.8,
+            "enc_params_m": 10.99,
+            "final_loss": 0.6335,
+            "nan_steps": 0
+          }
+        ],
+        "agg": {
+          "agent_r2_lin": {
+            "mean": -0.0556,
+            "std": 0.0254
+          },
+          "agent_r2_mlp": {
+            "mean": -0.091,
+            "std": 0.0
+          },
+          "block_pos_r2_lin": {
+            "mean": -0.1216,
+            "std": 0.0
+          },
+          "block_pos_r2_mlp": {
+            "mean": -0.1216,
+            "std": 0.0
+          },
+          "block_rot_r2_lin": {
+            "mean": 0.0701,
+            "std": 0.0202
+          },
+          "block_rot_r2_mlp": {
+            "mean": -0.0017,
+            "std": 0.0221
+          },
+          "reward_r2_mlp": {
+            "mean": 0.6651,
+            "std": 0.1466
+          },
+          "action_r2_mlp": {
+            "mean": -0.0927,
+            "std": 0.0
+          },
+          "static_calib_lin": {
+            "mean": 0.3996,
+            "std": 0.0226
+          },
+          "static_calib_mlp": {
+            "mean": 0.2032,
+            "std": 0.0269
+          },
+          "sensor_noise_lin": {
+            "mean": 0.0343,
+            "std": 0.0045
+          },
+          "sensor_noise_mlp": {
+            "mean": 0.0195,
+            "std": 0.0148
+          },
+          "roll1_r2": {
+            "mean": 0.8634,
+            "std": 0.0736
+          },
+          "roll4_r2": {
+            "mean": 0.8012,
+            "std": 0.0688
+          },
+          "eff_rank": {
+            "mean": 6.99,
+            "std": 2.3621
+          },
+          "z_std": {
+            "mean": 0.4191,
+            "std": 0.048
+          },
+          "train_sec": {
+            "mean": 96.8667,
+            "std": 1.3021
+          },
+          "ms_per_step": {
+            "mean": 80.58,
+            "std": 1.0697
+          },
+          "peak_vram_mb": {
+            "mean": 2989.4,
+            "std": 1.1431
+          },
+          "enc_params_m": {
+            "mean": 10.99,
+            "std": 0.0
+          },
+          "final_loss": {
+            "mean": 0.6992,
+            "std": 0.047
+          },
+          "nan_steps": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "PSReg": {
+        "runs": [
+          {
+            "agent_r2_lin": 0.0882,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": 0.0542,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.1174,
+            "block_rot_r2_mlp": -0.0062,
+            "reward_r2_mlp": 0.896,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.2271,
+            "static_calib_mlp": 0.0923,
+            "sensor_noise_lin": 0.0016,
+            "sensor_noise_mlp": -0.0005,
+            "roll1_r2": 0.789,
+            "roll4_r2": 0.4669,
+            "eff_rank": 32.41,
+            "z_std": 0.9808,
+            "train_sec": 110.8,
+            "ms_per_step": 92.42,
+            "peak_vram_mb": 2990.3,
+            "enc_params_m": 10.99,
+            "final_loss": -2.387,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.0591,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1095,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.1063,
+            "block_rot_r2_mlp": -0.0062,
+            "reward_r2_mlp": 0.8877,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.1845,
+            "static_calib_mlp": 0.1178,
+            "sensor_noise_lin": 0.0069,
+            "sensor_noise_mlp": -0.0005,
+            "roll1_r2": 0.7834,
+            "roll4_r2": 0.4655,
+            "eff_rank": 27.97,
+            "z_std": 0.9832,
+            "train_sec": 106.5,
+            "ms_per_step": 88.79,
+            "peak_vram_mb": 2990.3,
+            "enc_params_m": 10.99,
+            "final_loss": -2.0902,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.0559,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1089,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.1095,
+            "block_rot_r2_mlp": -0.0062,
+            "reward_r2_mlp": 0.8868,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.2425,
+            "static_calib_mlp": 0.1227,
+            "sensor_noise_lin": -0.0035,
+            "sensor_noise_mlp": -0.0005,
+            "roll1_r2": 0.7831,
+            "roll4_r2": 0.4589,
+            "eff_rank": 28.01,
+            "z_std": 0.996,
+            "train_sec": 107.8,
+            "ms_per_step": 89.64,
+            "peak_vram_mb": 2986.1,
+            "enc_params_m": 10.99,
+            "final_loss": -2.3202,
+            "nan_steps": 0
+          }
+        ],
+        "agg": {
+          "agent_r2_lin": {
+            "mean": 0.0677,
+            "std": 0.0145
+          },
+          "agent_r2_mlp": {
+            "mean": -0.091,
+            "std": 0.0
+          },
+          "block_pos_r2_lin": {
+            "mean": -0.0547,
+            "std": 0.077
+          },
+          "block_pos_r2_mlp": {
+            "mean": -0.1216,
+            "std": 0.0
+          },
+          "block_rot_r2_lin": {
+            "mean": 0.1111,
+            "std": 0.0047
+          },
+          "block_rot_r2_mlp": {
+            "mean": -0.0062,
+            "std": 0.0
+          },
+          "reward_r2_mlp": {
+            "mean": 0.8902,
+            "std": 0.0041
+          },
+          "action_r2_mlp": {
+            "mean": -0.0927,
+            "std": 0.0
+          },
+          "static_calib_lin": {
+            "mean": 0.218,
+            "std": 0.0245
+          },
+          "static_calib_mlp": {
+            "mean": 0.1109,
+            "std": 0.0133
+          },
+          "sensor_noise_lin": {
+            "mean": 0.0017,
+            "std": 0.0042
+          },
+          "sensor_noise_mlp": {
+            "mean": -0.0005,
+            "std": 0.0
+          },
+          "roll1_r2": {
+            "mean": 0.7852,
+            "std": 0.0027
+          },
+          "roll4_r2": {
+            "mean": 0.4638,
+            "std": 0.0035
+          },
+          "eff_rank": {
+            "mean": 29.4633,
+            "std": 2.0837
+          },
+          "z_std": {
+            "mean": 0.9867,
+            "std": 0.0067
+          },
+          "train_sec": {
+            "mean": 108.3667,
+            "std": 1.8006
+          },
+          "ms_per_step": {
+            "mean": 90.2833,
+            "std": 1.5502
+          },
+          "peak_vram_mb": {
+            "mean": 2988.9,
+            "std": 1.9799
+          },
+          "enc_params_m": {
+            "mean": 10.99,
+            "std": 0.0
+          },
+          "final_loss": {
+            "mean": -2.2658,
+            "std": 0.1271
+          },
+          "nan_steps": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    },
+    "official_clean": {
+      "SIGReg": {
+        "runs": [
+          {
+            "agent_r2_lin": -0.022,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.0915,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0748,
+            "block_rot_r2_mlp": 0.0286,
+            "reward_r2_mlp": 0.6484,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.6679,
+            "roll4_r2": 0.2546,
+            "eff_rank": 5.78,
+            "z_std": 0.8405,
+            "train_sec": 92.1,
+            "ms_per_step": 76.77,
+            "peak_vram_mb": 2986.1,
+            "enc_params_m": 10.99,
+            "final_loss": 0.7716,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": -0.0606,
+            "agent_r2_mlp": -0.091,
+            "block_pos_r2_lin": -0.1559,
+            "block_pos_r2_mlp": -0.1216,
+            "block_rot_r2_lin": 0.0302,
+            "block_rot_r2_mlp": -0.0648,
+            "reward_r2_mlp": 0.3499,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.6243,
+            "roll4_r2": 0.2459,
+            "eff_rank": 7.37,
+            "z_std": 0.8579,
+            "train_sec": 99.2,
+            "ms_per_step": 82.59,
+            "peak_vram_mb": 2986.8,
+            "enc_params_m": 10.99,
+            "final_loss": 0.7901,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.0538,
+            "agent_r2_mlp": -0.0273,
+            "block_pos_r2_lin": -0.0093,
+            "block_pos_r2_mlp": -0.1449,
+            "block_rot_r2_lin": 0.0599,
+            "block_rot_r2_mlp": 0.0239,
+            "reward_r2_mlp": 0.6234,
+            "action_r2_mlp": -0.0927,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.495,
+            "roll4_r2": 0.1796,
+            "eff_rank": 6.97,
+            "z_std": 0.7955,
+            "train_sec": 94.6,
+            "ms_per_step": 78.86,
+            "peak_vram_mb": 2987.3,
+            "enc_params_m": 10.99,
+            "final_loss": 0.9146,
+            "nan_steps": 0
+          }
+        ],
+        "agg": {
+          "agent_r2_lin": {
+            "mean": -0.0096,
+            "std": 0.0475
+          },
+          "agent_r2_mlp": {
+            "mean": -0.0698,
+            "std": 0.03
+          },
+          "block_pos_r2_lin": {
+            "mean": -0.0856,
+            "std": 0.06
+          },
+          "block_pos_r2_mlp": {
+            "mean": -0.1294,
+            "std": 0.011
+          },
+          "block_rot_r2_lin": {
+            "mean": 0.055,
+            "std": 0.0185
+          },
+          "block_rot_r2_mlp": {
+            "mean": -0.0041,
+            "std": 0.043
+          },
+          "reward_r2_mlp": {
+            "mean": 0.5406,
+            "std": 0.1352
+          },
+          "action_r2_mlp": {
+            "mean": -0.0927,
+            "std": 0.0
+          },
+          "static_calib_lin": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "static_calib_mlp": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "sensor_noise_lin": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "sensor_noise_mlp": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "roll1_r2": {
+            "mean": 0.5957,
+            "std": 0.0734
+          },
+          "roll4_r2": {
+            "mean": 0.2267,
+            "std": 0.0335
+          },
+          "eff_rank": {
+            "mean": 6.7067,
+            "std": 0.6753
+          },
+          "z_std": {
+            "mean": 0.8313,
+            "std": 0.0263
+          },
+          "train_sec": {
+            "mean": 95.3,
+            "std": 2.9405
+          },
+          "ms_per_step": {
+            "mean": 79.4067,
+            "std": 2.4072
+          },
+          "peak_vram_mb": {
+            "mean": 2986.7333,
+            "std": 0.4922
+          },
+          "enc_params_m": {
+            "mean": 10.99,
+            "std": 0.0
+          },
+          "final_loss": {
+            "mean": 0.8254,
+            "std": 0.0635
+          },
+          "nan_steps": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "VICReg": {
+        "runs": [
+          {
+            "agent_r2_lin": 0.2497,
+            "agent_r2_mlp": 0.2115,
+            "block_pos_r2_lin": 0.2098,
+            "block_pos_r2_mlp": 0.2774,
+            "block_rot_r2_lin": 0.1128,
+            "block_rot_r2_mlp": 0.0685,
+            "reward_r2_mlp": 0.9722,
+            "action_r2_mlp": 0.2466,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.8988,
+            "roll4_r2": 0.5293,
+            "eff_rank": 18.06,
+            "z_std": 0.5749,
+            "train_sec": 94.5,
+            "ms_per_step": 78.61,
+            "peak_vram_mb": 2987.0,
+            "enc_params_m": 10.99,
+            "final_loss": 0.5714,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.2295,
+            "agent_r2_mlp": 0.195,
+            "block_pos_r2_lin": 0.2744,
+            "block_pos_r2_mlp": 0.3019,
+            "block_rot_r2_lin": 0.0683,
+            "block_rot_r2_mlp": 0.1007,
+            "reward_r2_mlp": 0.9677,
+            "action_r2_mlp": 0.2221,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.8898,
+            "roll4_r2": 0.4967,
+            "eff_rank": 26.46,
+            "z_std": 0.6189,
+            "train_sec": 98.0,
+            "ms_per_step": 81.74,
+            "peak_vram_mb": 2990.0,
+            "enc_params_m": 10.99,
+            "final_loss": 0.5549,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.1449,
+            "agent_r2_mlp": 0.1611,
+            "block_pos_r2_lin": 0.0734,
+            "block_pos_r2_mlp": 0.245,
+            "block_rot_r2_lin": 0.1335,
+            "block_rot_r2_mlp": 0.083,
+            "reward_r2_mlp": 0.9515,
+            "action_r2_mlp": 0.1205,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.9137,
+            "roll4_r2": 0.5696,
+            "eff_rank": 11.03,
+            "z_std": 0.5139,
+            "train_sec": 96.1,
+            "ms_per_step": 79.89,
+            "peak_vram_mb": 2986.6,
+            "enc_params_m": 10.99,
+            "final_loss": 0.6165,
+            "nan_steps": 0
+          }
+        ],
+        "agg": {
+          "agent_r2_lin": {
+            "mean": 0.208,
+            "std": 0.0454
+          },
+          "agent_r2_mlp": {
+            "mean": 0.1892,
+            "std": 0.021
+          },
+          "block_pos_r2_lin": {
+            "mean": 0.1859,
+            "std": 0.0838
+          },
+          "block_pos_r2_mlp": {
+            "mean": 0.2748,
+            "std": 0.0233
+          },
+          "block_rot_r2_lin": {
+            "mean": 0.1049,
+            "std": 0.0272
+          },
+          "block_rot_r2_mlp": {
+            "mean": 0.0841,
+            "std": 0.0132
+          },
+          "reward_r2_mlp": {
+            "mean": 0.9638,
+            "std": 0.0089
+          },
+          "action_r2_mlp": {
+            "mean": 0.1964,
+            "std": 0.0546
+          },
+          "static_calib_lin": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "static_calib_mlp": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "sensor_noise_lin": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "sensor_noise_mlp": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "roll1_r2": {
+            "mean": 0.9008,
+            "std": 0.0099
+          },
+          "roll4_r2": {
+            "mean": 0.5319,
+            "std": 0.0298
+          },
+          "eff_rank": {
+            "mean": 18.5167,
+            "std": 6.3075
+          },
+          "z_std": {
+            "mean": 0.5692,
+            "std": 0.0431
+          },
+          "train_sec": {
+            "mean": 96.2,
+            "std": 1.4306
+          },
+          "ms_per_step": {
+            "mean": 80.08,
+            "std": 1.2849
+          },
+          "peak_vram_mb": {
+            "mean": 2987.8667,
+            "std": 1.5173
+          },
+          "enc_params_m": {
+            "mean": 10.99,
+            "std": 0.0
+          },
+          "final_loss": {
+            "mean": 0.5809,
+            "std": 0.026
+          },
+          "nan_steps": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "PSReg": {
+        "runs": [
+          {
+            "agent_r2_lin": 0.268,
+            "agent_r2_mlp": 0.2795,
+            "block_pos_r2_lin": 0.2701,
+            "block_pos_r2_mlp": 0.4527,
+            "block_rot_r2_lin": 0.1236,
+            "block_rot_r2_mlp": 0.2148,
+            "reward_r2_mlp": 0.9797,
+            "action_r2_mlp": 0.2577,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.8405,
+            "roll4_r2": 0.2925,
+            "eff_rank": 49.61,
+            "z_std": 0.1126,
+            "train_sec": 111.1,
+            "ms_per_step": 92.53,
+            "peak_vram_mb": 2989.8,
+            "enc_params_m": 10.99,
+            "final_loss": -2.8233,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.3202,
+            "agent_r2_mlp": 0.322,
+            "block_pos_r2_lin": 0.3319,
+            "block_pos_r2_mlp": 0.4493,
+            "block_rot_r2_lin": 0.1442,
+            "block_rot_r2_mlp": 0.2087,
+            "reward_r2_mlp": 0.9772,
+            "action_r2_mlp": 0.3478,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.8219,
+            "roll4_r2": 0.1011,
+            "eff_rank": 50.83,
+            "z_std": 0.0696,
+            "train_sec": 109.3,
+            "ms_per_step": 91.05,
+            "peak_vram_mb": 2989.9,
+            "enc_params_m": 10.99,
+            "final_loss": -2.6562,
+            "nan_steps": 0
+          },
+          {
+            "agent_r2_lin": 0.2333,
+            "agent_r2_mlp": 0.2415,
+            "block_pos_r2_lin": 0.1683,
+            "block_pos_r2_mlp": 0.391,
+            "block_rot_r2_lin": 0.1232,
+            "block_rot_r2_mlp": 0.2272,
+            "reward_r2_mlp": 0.9712,
+            "action_r2_mlp": 0.2801,
+            "static_calib_lin": 0.0,
+            "static_calib_mlp": 0.0,
+            "sensor_noise_lin": 0.0,
+            "sensor_noise_mlp": 0.0,
+            "roll1_r2": 0.8071,
+            "roll4_r2": 0.2807,
+            "eff_rank": 48.17,
+            "z_std": 0.0357,
+            "train_sec": 109.4,
+            "ms_per_step": 90.74,
+            "peak_vram_mb": 2989.9,
+            "enc_params_m": 10.99,
+            "final_loss": -2.8463,
+            "nan_steps": 0
+          }
+        ],
+        "agg": {
+          "agent_r2_lin": {
+            "mean": 0.2738,
+            "std": 0.0357
+          },
+          "agent_r2_mlp": {
+            "mean": 0.281,
+            "std": 0.0329
+          },
+          "block_pos_r2_lin": {
+            "mean": 0.2568,
+            "std": 0.0675
+          },
+          "block_pos_r2_mlp": {
+            "mean": 0.431,
+            "std": 0.0283
+          },
+          "block_rot_r2_lin": {
+            "mean": 0.1303,
+            "std": 0.0098
+          },
+          "block_rot_r2_mlp": {
+            "mean": 0.2169,
+            "std": 0.0077
+          },
+          "reward_r2_mlp": {
+            "mean": 0.976,
+            "std": 0.0036
+          },
+          "action_r2_mlp": {
+            "mean": 0.2952,
+            "std": 0.0383
+          },
+          "static_calib_lin": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "static_calib_mlp": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "sensor_noise_lin": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "sensor_noise_mlp": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "roll1_r2": {
+            "mean": 0.8232,
+            "std": 0.0137
+          },
+          "roll4_r2": {
+            "mean": 0.2248,
+            "std": 0.0876
+          },
+          "eff_rank": {
+            "mean": 49.5367,
+            "std": 1.0872
+          },
+          "z_std": {
+            "mean": 0.0726,
+            "std": 0.0315
+          },
+          "train_sec": {
+            "mean": 109.9333,
+            "std": 0.826
+          },
+          "ms_per_step": {
+            "mean": 91.44,
+            "std": 0.7811
+          },
+          "peak_vram_mb": {
+            "mean": 2989.8667,
+            "std": 0.0471
+          },
+          "enc_params_m": {
+            "mean": 10.99,
+            "std": 0.0
+          },
+          "final_loss": {
+            "mean": -2.7753,
+            "std": 0.0847
+          },
+          "nan_steps": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    }
+  }
+}

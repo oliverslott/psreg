@@ -1,0 +1,43 @@
+# Python & packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Large auto-downloaded dataset & benchmark caches
+dmc_bench/davis_cache/
+vit_bench/cache/
+benchmarks/cache/
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Intermediate pilot & exploratory swarm logs (excluded from public repo)
+dmc_bench/results/pilot.*
+proposals/exploits/*.json
+proposals/01_*
+proposals/02_*
+proposals/03_*
+proposals/04_*
+proposals/05*
+proposals/v2_01_*
+proposals/v2_02_*
+proposals/v2_04_*
+benchmarks/results/baselines.*
+benchmarks/results/dynamics_v1.*
+benchmarks/results/infotheory_v1.*
+benchmarks/results/sketched_spectral_v1.*
+benchmarks/results/v2_baselines*
+benchmarks/results/final_tournament.*
+
+# LaTeX build intermediates
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
